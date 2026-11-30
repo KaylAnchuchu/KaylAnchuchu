@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="profile.jpg" width="180" alt="Khylle Ancheta">
+<img src="formal.jpg" width="180" alt="Khylle Ancheta">
 
 # Hi there, I'm Khylle Ancheta! 👋
 
