@@ -26,7 +26,7 @@ I am passionate about exploring new technologies, improving my programming skill
 **Bachelor of Science in Information Technology (BSIT)**
 
 - **University:** New Era University
-- **Year:** 2021 – Present
+- **Year:** 2025 – Present
 
 ---
 
